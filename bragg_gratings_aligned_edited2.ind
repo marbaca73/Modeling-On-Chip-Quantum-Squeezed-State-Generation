@@ -1,0 +1,3389 @@
+
+alpha = 0
+background_index = 1
+boundary_max = 1.25
+boundary_max_y = 1.85
+boundary_min = -1.25
+boundary_min_y = -1.85
+cover_index = 1
+delta = 2.47
+dimension = 3
+domain_max = 17.349
+domain_min = -17.349
+eim = 0
+fdtd_display_res_auto = DISPLAY_RES_AUTO
+fdtd_excitation_type = 1
+fdtd_monitor_time = lambda/4
+fdtd_monitor_time_auto = MONITOR_TIME_AUTO
+fdtd_optimize_warned = 2
+fdtd_pml_cells = 10
+fdtd_pml_cells_enable = 1
+fdtd_stop_auto = 1
+fdtd_stop_time = 253.5954769
+fdtd_stop_time_auto = 1
+fdtd_time_step = 0.008244680851
+fdtd_time_step_auto = 1
+fdtd_update_time = 9*lambda/4
+fdtd_update_time_auto = DISPLAY_TIME_AUTO
+free_space_wavelength = 1.55
+grid_size = 0.022
+grid_size_y = 0.022
+grid_size_z = 0.022
+height = 0.22
+k0 = (2*pi)/free_space_wavelength
+lambda = free_space_wavelength
+launch_height = 0.44
+launch_position = 0
+launch_position_y = 0.11
+launch_position_z = -16.524
+launch_width = 0.9
+sim_tool = ST_FULLWAVE
+structure = STRUCT_CHANNEL
+width = 0.45
+
+
+material 1
+	name = Si
+	origin = Path=/RSoft/Semiconductors/Si Date=08/30/2019 Time=11:00
+	comment = Lambda_Min=6.199e-4, Lambda_Max=10, Src=RSoft-Mixed
+	optical
+		ni = userimag("<rsoftmat>\Si_nk.dat",free_space_wavelength)
+		nr = userreal("<rsoftmat>\Si_nk.dat",free_space_wavelength)
+	end optical
+	electro_optic
+		eps_xx = 11.8
+		eps_yy = 11.8
+		eps_zz = 11.8
+	end electro_optic
+	thermo_optic
+		kappa_xx = 150*1e-6
+		kappa_yy = 150*1e-6
+		kappa_zz = 150*1e-6
+		r = 0.00024
+	end thermo_optic
+	stress_optic
+		E = 130
+		alpha = 3.6e-06
+		nu = 0.27
+		p1 = -0.101
+		p2 = 0.0094
+	end stress_optic
+	semiconductor
+		elem_matfile = Si.mat
+	end semiconductor
+end material
+
+material 2
+	name = SiO2
+	origin = Path=/RSoft/Dielectrics/SiO2 Date=03/25/2022 Time=11:00
+	comment = Lambda_Min=0.2, Lambda_Max=3.37, Src=J.Opt.Soc.Am/Vol-55/pp-1205
+	optical
+		ni = userimag("<rsoftmat>\SiO2_nk.dat",free_space_wavelength)
+		nr = userreal("<rsoftmat>\SiO2_nk.dat",free_space_wavelength)
+	end optical
+	epsinf = 1
+	num_dsp = 3
+	delta_1 = 5873.621094
+	a_1 = 1
+	b_1 = 0
+	c_1 = 8437.094835
+	delta_2 = 1191.892625
+	a_2 = 1
+	b_2 = 0
+	c_2 = 2921.716498
+	delta_3 = 0.3622641
+	a_3 = 1
+	b_3 = 0
+	c_3 = 0.4036462
+	electro_optic
+		eps_xx = 3.8
+		eps_yy = 3.8
+		eps_zz = 3.8
+	end electro_optic
+	thermo_optic
+		kappa_xx = 1.38*1e-6
+		kappa_yy = 1.38*1e-6
+		kappa_zz = 1.38*1e-6
+		r = 1e-05
+	end thermo_optic
+	stress_optic
+		E = 76.7
+		alpha = 5.4e-07
+		nu = 0.186
+		p1 = 0.16
+		p2 = 0.27
+	end stress_optic
+	semiconductor
+		elem_matfile = Oxide.mat
+		reg_regtype = oxide
+	end semiconductor
+end material
+
+
+segment 1
+	comp_name = Substrate
+	begin.x = 0
+	begin.y = -1
+	begin.z = -18.349
+	begin.height = 2
+	begin.width = 4.5
+	begin.delta = 0.44
+	end.x = 0
+	end.y = -1
+	end.z = 18.349
+	end.height = 2
+	end.width = 4.5
+	end.delta = 0.44
+	mat_name = SiO2
+end segment
+
+segment 2
+	comp_name = Core
+	begin.x = 0
+	begin.y = 0.11
+	begin.z = -18.349
+	begin.height = 0.22
+	begin.width = 0.45
+	begin.delta = 2.47
+	end.x = 0
+	end.y = 0.11
+	end.z = 18.349
+	end.height = 0.22
+	end.width = 0.45
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 3
+	comp_name = +tooth
+	tags = groups=Right,Right Side Teeth  Side Teeth
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -16.2
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -16.038
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 4
+	comp_name = -tooth
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -16.2
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -16.038
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 5
+	tags = groups=Right,Right Side Teeth  Side Teeth
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -15.876
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -15.714
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 6
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -15.876
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -15.714
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 7
+	tags = groups=Right Side Teeth
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -15.552
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -15.39
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 8
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -15.552
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -15.39
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 9
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -15.228
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -15.066
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 10
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -15.228
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -15.066
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 11
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -14.904
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -14.742
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 12
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -14.904
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -14.742
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 13
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -14.58
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -14.418
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 14
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -14.58
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -14.418
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 15
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -14.256
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -14.094
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 16
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -14.256
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -14.094
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 17
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -13.932
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -13.77
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 18
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -13.932
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -13.77
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 19
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -13.608
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -13.446
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 20
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -13.608
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -13.446
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 21
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -13.284
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -13.122
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 22
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -13.284
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -13.122
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 23
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -12.96
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -12.798
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 24
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -12.96
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -12.798
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 25
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -12.636
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -12.474
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 26
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -12.636
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -12.474
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 27
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -12.312
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -12.15
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 28
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -12.312
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -12.15
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 29
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -11.988
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -11.826
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 30
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -11.988
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -11.826
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 31
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -11.664
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -11.502
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 32
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -11.664
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -11.502
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 33
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -11.34
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -11.178
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 34
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -11.34
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -11.178
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 35
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -11.016
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -10.854
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 36
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -11.016
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -10.854
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 37
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -10.692
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -10.53
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 38
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -10.692
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -10.53
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 39
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -10.368
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -10.206
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 40
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -10.368
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -10.206
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 41
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -10.044
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -9.882
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 42
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -10.044
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -9.882
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 43
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -9.72
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -9.558
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 44
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -9.72
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -9.558
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 45
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -9.396
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -9.234
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 46
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -9.396
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -9.234
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 47
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -9.072
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -8.91
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 48
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -9.072
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -8.91
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 49
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -8.748
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -8.586
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 50
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -8.748
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -8.586
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 51
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -8.424
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -8.262
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 52
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -8.424
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -8.262
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 53
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -8.1
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -7.938
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 54
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -8.1
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -7.938
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 55
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -7.776
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -7.614
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 56
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -7.776
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -7.614
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 57
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -7.452
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -7.29
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 58
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -7.452
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -7.29
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 59
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -7.128
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -6.966
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 60
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -7.128
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -6.966
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 61
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -6.804
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -6.642
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 62
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -6.804
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -6.642
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 63
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -6.48
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -6.318
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 64
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -6.48
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -6.318
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 65
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -6.156
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -5.994
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 66
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -6.156
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -5.994
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 67
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -5.832
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -5.67
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 68
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -5.832
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -5.67
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 69
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -5.508
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -5.346
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 70
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -5.508
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -5.346
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 71
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -5.184
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -5.022
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 72
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -5.184
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -5.022
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 73
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -4.86
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -4.698
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 74
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -4.86
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -4.698
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 75
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -4.536
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -4.374
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 76
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -4.536
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -4.374
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 77
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -4.212
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -4.05
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 78
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -4.212
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -4.05
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 79
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -3.888
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -3.726
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 80
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -3.888
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -3.726
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 81
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -3.564
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -3.402
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 82
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -3.564
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -3.402
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 83
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -3.24
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -3.078
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 84
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -3.24
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -3.078
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 85
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -2.916
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -2.754
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 86
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -2.916
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -2.754
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 87
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -2.592
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -2.43
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 88
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -2.592
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -2.43
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 89
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -2.268
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -2.106
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 90
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -2.268
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -2.106
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 91
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -1.944
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -1.782
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 92
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -1.944
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -1.782
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 93
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -1.62
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -1.458
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 94
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -1.62
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -1.458
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 95
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -1.296
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -1.134
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 96
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -1.296
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -1.134
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 97
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -0.972
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -0.81
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 98
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -0.972
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -0.81
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 99
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -0.648
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -0.486
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 100
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -0.648
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -0.486
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 101
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = -0.324
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = -0.162
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 102
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = -0.324
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = -0.162
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 103
+	comp_name = Center_Right
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 0
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 0.162
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = SiO2
+end segment
+
+segment 104
+	comp_name = Center_Left
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 0
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 0.162
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = SiO2
+end segment
+
+segment 105
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 0.324
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 0.486
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 106
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 0.324
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 0.486
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 107
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 0.648
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 0.81
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 108
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 0.648
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 0.81
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 109
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 0.972
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 1.134
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 110
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 0.972
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 1.134
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 111
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 1.296
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 1.458
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 112
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 1.296
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 1.458
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 113
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 1.62
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 1.782
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 114
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 1.62
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 1.782
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 115
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 1.944
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 2.106
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 116
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 1.944
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 2.106
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 117
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 2.268
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 2.43
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 118
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 2.268
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 2.43
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 119
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 2.592
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 2.754
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 120
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 2.592
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 2.754
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 121
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 2.916
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 3.078
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 122
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 2.916
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 3.078
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 123
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 3.24
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 3.402
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 124
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 3.24
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 3.402
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 125
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 3.564
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 3.726
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 126
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 3.564
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 3.726
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 127
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 3.888
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 4.05
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 128
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 3.888
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 4.05
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 129
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 4.212
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 4.374
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 130
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 4.212
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 4.374
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 131
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 4.536
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 4.698
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 132
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 4.536
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 4.698
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 133
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 4.86
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 5.022
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 134
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 4.86
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 5.022
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 135
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 5.184
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 5.346
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 136
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 5.184
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 5.346
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 137
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 5.508
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 5.67
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 138
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 5.508
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 5.67
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 139
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 5.832
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 5.994
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 140
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 5.832
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 5.994
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 141
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 6.156
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 6.318
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 142
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 6.156
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 6.318
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 143
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 6.48
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 6.642
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 144
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 6.48
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 6.642
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 145
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 6.804
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 6.966
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 146
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 6.804
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 6.966
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 147
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 7.128
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 7.29
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 148
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 7.128
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 7.29
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 149
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 7.452
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 7.614
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 150
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 7.452
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 7.614
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 151
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 7.776
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 7.938
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 152
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 7.776
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 7.938
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 153
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 8.1
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 8.262
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 154
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 8.1
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 8.262
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 155
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 8.424
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 8.586
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 156
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 8.424
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 8.586
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 157
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 8.748
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 8.91
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 158
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 8.748
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 8.91
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 159
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 9.072
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 9.234
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 160
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 9.072
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 9.234
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 161
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 9.396
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 9.558
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 162
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 9.396
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 9.558
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 163
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 9.72
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 9.882
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 164
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 9.72
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 9.882
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 165
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 10.044
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 10.206
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 166
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 10.044
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 10.206
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 167
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 10.368
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 10.53
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 168
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 10.368
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 10.53
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 169
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 10.692
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 10.854
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 170
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 10.692
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 10.854
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 171
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 11.016
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 11.178
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 172
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 11.016
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 11.178
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 173
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 11.34
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 11.502
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 174
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 11.34
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 11.502
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 175
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 11.664
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 11.826
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 176
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 11.664
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 11.826
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 177
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 11.988
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 12.15
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 178
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 11.988
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 12.15
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 179
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 12.312
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 12.474
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 180
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 12.312
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 12.474
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 181
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 12.636
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 12.798
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 182
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 12.636
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 12.798
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 183
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 12.96
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 13.122
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 184
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 12.96
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 13.122
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 185
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 13.284
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 13.446
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 186
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 13.284
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 13.446
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 187
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 13.608
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 13.77
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 188
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 13.608
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 13.77
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 189
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 13.932
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 14.094
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 190
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 13.932
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 14.094
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 191
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 14.256
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 14.418
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 192
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 14.256
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 14.418
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 193
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 14.58
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 14.742
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 194
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 14.58
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 14.742
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 195
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 14.904
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 15.066
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 196
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 14.904
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 15.066
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 197
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 15.228
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 15.39
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 198
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 15.228
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 15.39
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 199
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 15.552
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 15.714
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 200
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 15.552
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 15.714
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 201
+	begin.x = 0.25
+	begin.y = 0.11
+	begin.z = 15.876
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = 0.25
+	end.y = 0.11
+	end.z = 16.038
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+segment 202
+	begin.x = -0.25
+	begin.y = 0.11
+	begin.z = 15.876
+	begin.height = 0.22
+	begin.width = 0.05
+	begin.delta = 2.47
+	end.x = -0.25
+	end.y = 0.11
+	end.z = 16.038
+	end.height = 0.22
+	end.width = 0.05
+	end.delta = 2.47
+	mat_name = Si
+end segment
+
+time_monitor 203
+	profile_type = PROF_INACTIVE
+	color = 2
+	type = TIMEMON_FIELD
+	timeaverage = 2
+	begin.x = 0
+	begin.y = 0.11
+	begin.z = 16.524
+	begin.height = 1.1
+	begin.width = 1.35
+end time_monitor
+
+
+
+
+launch_field 1
+	launch_pathway = 0
+	launch_type = LAUNCH_WGMODE
+	launch_width = 0.9
+	launch_height = 0.44
+	launch_position = 0
+	launch_position_y = 0.11
+	launch_position_z = -16.524
+end launch_field
+
+
