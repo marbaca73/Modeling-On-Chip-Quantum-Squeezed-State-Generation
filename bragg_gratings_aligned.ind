@@ -1,0 +1,3064 @@
+alpha = 0
+background_index = 1.0
+boundary_max = 1.250000
+boundary_max_y = 1.850000
+boundary_min = -1.250000
+boundary_min_y = -1.850000
+delta = 2.470000
+dimension = 3
+domain_max = 17.349000
+domain_min = -17.349000
+eim = 0
+fdtd_pml_cells = 10
+fdtd_stop_time = 1500
+free_space_wavelength = 1.532
+grid_size = 0.022
+grid_size_y = 0.022
+grid_size_z = 0.022
+height = 0.22
+k0 = (2*pi)/free_space_wavelength
+sim_tool = ST_FULLWAVE
+structure = STRUCT_CHANNEL
+width = 0.45
+
+segment 1
+	begin.x = 0.000000
+	begin.y = -1.000000
+	begin.z = -18.349000
+	begin.height = 2.000000
+	begin.width = 4.500000
+	begin.delta = 0.440000
+	end.x = 0.000000
+	end.y = -1.000000
+	end.z = 18.349000
+	end.height = 2.000000
+	end.width = 4.500000
+	end.delta = 0.440000
+end segment
+
+segment 2
+	begin.x = 0.000000
+	begin.y = 0.110000
+	begin.z = -18.349000
+	begin.height = 0.220000
+	begin.width = 0.450000
+	begin.delta = 2.470000
+	end.x = 0.000000
+	end.y = 0.110000
+	end.z = 18.349000
+	end.height = 0.220000
+	end.width = 0.450000
+	end.delta = 2.470000
+end segment
+
+segment 3
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -16.200000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -16.038000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 4
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -16.200000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -16.038000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 5
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -15.876000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -15.714000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 6
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -15.876000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -15.714000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 7
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -15.552000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -15.390000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 8
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -15.552000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -15.390000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 9
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -15.228000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -15.066000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 10
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -15.228000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -15.066000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 11
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -14.904000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -14.742000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 12
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -14.904000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -14.742000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 13
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -14.580000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -14.418000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 14
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -14.580000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -14.418000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 15
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -14.256000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -14.094000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 16
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -14.256000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -14.094000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 17
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -13.932000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -13.770000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 18
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -13.932000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -13.770000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 19
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -13.608000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -13.446000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 20
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -13.608000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -13.446000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 21
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -13.284000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -13.122000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 22
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -13.284000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -13.122000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 23
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -12.960000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -12.798000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 24
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -12.960000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -12.798000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 25
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -12.636000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -12.474000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 26
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -12.636000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -12.474000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 27
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -12.312000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -12.150000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 28
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -12.312000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -12.150000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 29
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -11.988000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -11.826000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 30
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -11.988000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -11.826000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 31
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -11.664000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -11.502000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 32
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -11.664000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -11.502000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 33
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -11.340000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -11.178000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 34
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -11.340000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -11.178000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 35
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -11.016000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -10.854000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 36
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -11.016000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -10.854000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 37
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -10.692000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -10.530000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 38
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -10.692000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -10.530000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 39
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -10.368000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -10.206000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 40
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -10.368000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -10.206000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 41
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -10.044000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -9.882000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 42
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -10.044000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -9.882000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 43
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -9.720000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -9.558000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 44
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -9.720000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -9.558000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 45
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -9.396000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -9.234000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 46
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -9.396000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -9.234000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 47
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -9.072000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -8.910000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 48
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -9.072000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -8.910000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 49
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -8.748000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -8.586000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 50
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -8.748000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -8.586000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 51
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -8.424000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -8.262000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 52
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -8.424000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -8.262000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 53
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -8.100000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -7.938000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 54
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -8.100000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -7.938000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 55
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -7.776000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -7.614000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 56
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -7.776000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -7.614000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 57
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -7.452000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -7.290000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 58
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -7.452000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -7.290000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 59
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -7.128000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -6.966000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 60
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -7.128000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -6.966000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 61
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -6.804000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -6.642000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 62
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -6.804000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -6.642000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 63
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -6.480000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -6.318000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 64
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -6.480000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -6.318000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 65
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -6.156000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -5.994000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 66
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -6.156000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -5.994000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 67
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -5.832000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -5.670000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 68
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -5.832000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -5.670000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 69
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -5.508000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -5.346000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 70
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -5.508000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -5.346000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 71
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -5.184000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -5.022000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 72
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -5.184000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -5.022000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 73
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -4.860000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -4.698000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 74
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -4.860000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -4.698000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 75
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -4.536000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -4.374000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 76
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -4.536000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -4.374000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 77
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -4.212000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -4.050000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 78
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -4.212000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -4.050000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 79
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -3.888000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -3.726000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 80
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -3.888000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -3.726000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 81
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -3.564000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -3.402000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 82
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -3.564000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -3.402000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 83
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -3.240000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -3.078000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 84
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -3.240000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -3.078000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 85
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -2.916000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -2.754000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 86
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -2.916000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -2.754000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 87
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -2.592000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -2.430000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 88
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -2.592000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -2.430000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 89
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -2.268000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -2.106000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 90
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -2.268000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -2.106000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 91
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -1.944000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -1.782000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 92
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -1.944000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -1.782000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 93
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -1.620000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -1.458000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 94
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -1.620000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -1.458000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 95
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -1.296000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -1.134000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 96
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -1.296000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -1.134000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 97
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -0.972000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -0.810000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 98
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -0.972000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -0.810000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 99
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -0.648000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -0.486000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 100
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -0.648000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -0.486000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 101
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = -0.324000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = -0.162000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 102
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = -0.324000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = -0.162000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 103
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 0.000000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 0.162000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 104
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 0.000000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 0.162000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 105
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 0.324000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 0.486000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 106
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 0.324000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 0.486000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 107
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 0.648000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 0.810000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 108
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 0.648000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 0.810000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 109
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 0.972000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 1.134000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 110
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 0.972000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 1.134000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 111
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 1.296000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 1.458000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 112
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 1.296000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 1.458000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 113
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 1.620000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 1.782000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 114
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 1.620000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 1.782000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 115
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 1.944000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 2.106000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 116
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 1.944000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 2.106000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 117
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 2.268000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 2.430000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 118
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 2.268000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 2.430000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 119
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 2.592000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 2.754000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 120
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 2.592000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 2.754000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 121
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 2.916000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 3.078000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 122
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 2.916000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 3.078000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 123
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 3.240000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 3.402000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 124
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 3.240000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 3.402000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 125
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 3.564000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 3.726000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 126
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 3.564000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 3.726000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 127
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 3.888000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 4.050000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 128
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 3.888000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 4.050000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 129
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 4.212000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 4.374000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 130
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 4.212000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 4.374000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 131
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 4.536000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 4.698000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 132
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 4.536000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 4.698000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 133
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 4.860000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 5.022000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 134
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 4.860000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 5.022000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 135
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 5.184000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 5.346000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 136
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 5.184000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 5.346000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 137
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 5.508000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 5.670000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 138
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 5.508000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 5.670000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 139
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 5.832000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 5.994000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 140
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 5.832000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 5.994000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 141
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 6.156000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 6.318000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 142
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 6.156000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 6.318000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 143
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 6.480000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 6.642000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 144
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 6.480000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 6.642000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 145
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 6.804000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 6.966000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 146
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 6.804000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 6.966000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 147
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 7.128000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 7.290000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 148
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 7.128000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 7.290000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 149
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 7.452000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 7.614000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 150
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 7.452000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 7.614000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 151
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 7.776000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 7.938000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 152
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 7.776000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 7.938000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 153
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 8.100000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 8.262000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 154
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 8.100000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 8.262000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 155
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 8.424000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 8.586000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 156
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 8.424000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 8.586000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 157
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 8.748000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 8.910000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 158
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 8.748000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 8.910000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 159
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 9.072000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 9.234000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 160
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 9.072000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 9.234000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 161
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 9.396000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 9.558000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 162
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 9.396000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 9.558000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 163
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 9.720000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 9.882000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 164
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 9.720000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 9.882000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 165
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 10.044000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 10.206000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 166
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 10.044000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 10.206000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 167
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 10.368000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 10.530000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 168
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 10.368000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 10.530000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 169
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 10.692000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 10.854000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 170
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 10.692000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 10.854000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 171
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 11.016000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 11.178000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 172
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 11.016000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 11.178000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 173
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 11.340000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 11.502000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 174
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 11.340000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 11.502000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 175
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 11.664000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 11.826000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 176
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 11.664000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 11.826000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 177
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 11.988000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 12.150000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 178
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 11.988000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 12.150000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 179
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 12.312000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 12.474000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 180
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 12.312000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 12.474000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 181
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 12.636000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 12.798000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 182
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 12.636000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 12.798000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 183
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 12.960000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 13.122000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 184
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 12.960000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 13.122000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 185
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 13.284000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 13.446000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 186
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 13.284000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 13.446000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 187
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 13.608000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 13.770000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 188
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 13.608000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 13.770000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 189
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 13.932000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 14.094000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 190
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 13.932000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 14.094000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 191
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 14.256000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 14.418000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 192
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 14.256000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 14.418000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 193
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 14.580000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 14.742000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 194
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 14.580000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 14.742000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 195
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 14.904000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 15.066000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 196
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 14.904000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 15.066000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 197
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 15.228000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 15.390000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 198
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 15.228000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 15.390000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 199
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 15.552000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 15.714000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 200
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 15.552000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 15.714000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 201
+	begin.x = 0.250000
+	begin.y = 0.110000
+	begin.z = 15.876000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = 0.250000
+	end.y = 0.110000
+	end.z = 16.038000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+segment 202
+	begin.x = -0.250000
+	begin.y = 0.110000
+	begin.z = 15.876000
+	begin.height = 0.220000
+	begin.width = 0.050000
+	begin.delta = 2.470000
+	end.x = -0.250000
+	end.y = 0.110000
+	end.z = 16.038000
+	end.height = 0.220000
+	end.width = 0.050000
+	end.delta = 2.470000
+end segment
+
+launch_field 1
+	launch_pathway = 0
+	launch_type = LAUNCH_WGMODE
+	launch_mode = 0
+	launch_align_file = 1
+	launch_position = 0.000000
+	launch_position_y = 0.110000
+	launch_position_z = -16.524000
+	launch_width = 0.900000
+	launch_height = 0.440000
+end launch_field
